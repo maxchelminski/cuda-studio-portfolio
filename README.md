@@ -1,6 +1,6 @@
 ﻿# CUDA Studio Portfolio
 
-Hands-on GPU performance case studies authored by **Maximilian Chelminski** — built with CUDA C++, verified against independent double-precision CPU references, and packaged with standalone build and replay scripts.
+Hands-on GPU performance case studies authored by **Maximilian Chelminski** built with CUDA C++, packaged with standalone build and replay scripts. All studies are based on the CUDA course I created and am studying from at https://github.com/maxchelminski/cuda-studio.
 
 ## Case Studies
 
