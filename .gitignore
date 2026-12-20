@@ -1,0 +1,8 @@
+﻿build/
+*.exe
+*.obj
+*.pdb
+*.lib
+*.exp
+__pycache__/
+*.pyc
